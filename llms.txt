@@ -1,0 +1,19 @@
+# Four-Interval Noise Witness
+
+How many free intervals on a common timing grid let system-only pulses rule out a preselected stochastic sequence of channels?
+
+Read README.md for the experiment, then science/model.md for the exact theorem. A finite probe starts independently of a finite bath in the maximally mixed bath state. The Hamiltonian is static. Four equal intervals of suitable duration suffice whenever a fixed bath control basis is absent. The worst-case necessity of four follows from a qubit example. The null permits a preselected joint distribution of completely positive trace-preserving maps. A memory that measures the input and uses feedback is outside it.
+
+Scientific routes
+- science/witness.md derives the projected contrast, the separation by rotations and the short-time signs.
+- science/three.md constructs the exact common phase law on one grid. Its last section separates pooling of different grids against a consistent scalar field.
+- science/spin.md gives the full two-spin response, unit peak, revival and a test of a proposed classical example.
+- science/sensitivity.md gives the Haar-averaged coefficient, timing bound, shot estimates and error model.
+- science/approximation.md proves a matching single-run sixth-order bound for commuting couplings with a noncommuting bath drift. This gives no minimax shot exponent.
+
+Learning and reproduction
+- learning/TUTORIAL.md works through one setting and the resulting data.
+- learning/BRIDGE.md connects Milz and Modi, Sections V.D and VI.A, to the experiment.
+- learning/MILESTONES.md links 12 background and 18 result milestones.
+- references/RELATED_WORK.md separates causal breaks, higher correlations, Hamiltonian classification and this fixed-grid result. See references/references.bib.
+- verification/README.md documents python3 -B verification/check.py and python3 -B verification/moments.py. These are finite checks. The proofs are in science/.
