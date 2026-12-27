@@ -25,7 +25,7 @@ Four is the smallest interval count that works uniformly over finite dimensions.
 
 ## Decomposition and proof route
 
-Write $`\tau_s=\mathrm{Tr}_S/s`$ and $`\tau_d=\mathrm{Tr}_E/d`$, also for normalized partial traces. Choose an orthonormal traceless Hermitian basis $`S_i`$ with $`\tau_s(S_iS_j)=\delta_{ij}`$. With $`N=s^2-1`$ write
+Write $`\tau_s=\mathrm{Tr}_S/s`$ and $`\tau_d=\mathrm{Tr}_E/d`$, also for normalized partial traces. Choose an orthonormal traceless Hermitian basis $`S_i`$ with $`\tau_s(S_{i}S_{j})=\delta_{ij}`$. With $`N=s^2-1`$ write
 
 ```math
 H=I_s\otimes A+\sum_{i=1}^N S_i\otimes B_i .

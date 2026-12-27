@@ -2,7 +2,7 @@
 
 **Can a fluctuating classical field explain every experiment on a noisy probe?** A single qubit can give exactly the same data as a classical field in every three-interval experiment on a fixed schedule. A fourth interval can reveal a signal of magnitude one.
 
-The result holds more generally for finite systems coupled to a finite, initially maximally mixed bath by a time-independent Hamiltonian. Four equal intervals of a suitably chosen length suffice whenever no fixed bath basis reduces the evolution to a random choice of system Hamiltonian. The qubit example makes four the smallest uniform bound.
+The four-interval guarantee holds more generally for finite systems coupled to a finite, initially maximally mixed bath by a time-independent Hamiltonian. Four equal intervals of a suitably chosen length suffice whenever no fixed bath basis reduces the evolution to a random choice of system Hamiltonian. The qubit example makes four the smallest uniform bound.
 
 ## The experiment
 
@@ -16,6 +16,8 @@ For a qubit the middle pulse is chosen uniformly from I, X, Y and Z. Averaged ov
 | Noncommuting bath coupling operators | A suitable signal starts at fourth order in time |
 | Commuting couplings with a bath drift that rotates them | A suitable signal starts at sixth order |
 | [Two spins at the optimal example time](science/spin.md) | −1 |
+
+For commuting couplings rotated by the bath drift, a classical random Hamiltonian matches every pulse program through fifth order in time. The sixth power is therefore sharp for the best single-run separation. The number of trials needed to see it depends on the Hamiltonian.
 
 The classical model draws its noise history independently of the input and pulses. A controller that learns something about the probe and uses feedback lies outside this test. The three-interval lower bound concerns **one common timing grid**. Comparing multiple schedules against one continuous classical field changes the question.
 
@@ -32,6 +34,7 @@ From the repository root with Python 3, NumPy and SciPy, run
 
 ```bash
 python3 -B verification/check.py
+python3 -B verification/moments.py
 ```
 
 The [verification guide](verification/README.md) explains how the checks compare complete matrix evolution with the classical simulation, spin formula and short-time predictions. Small examples complement the proofs.

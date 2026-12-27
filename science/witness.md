@@ -56,7 +56,7 @@ In the identity for $`T_C`$ we may consequently replace $`R`$ by the map $`Y\map
 
 ## Second order
 
-Expanding both exponentials gives, for $`C_{ji}=-[B_j,B_i]`$ and $`G(M)=T_C(1,M)=\tau_s L^2M`$,
+Expanding both exponentials gives, for $`C_{ji}=-[B_j,B_i]`$ and $`G(M)=T_C(\mathrm{id},M)=\tau_s L^2M`$,
 
 ```math
 F_2=\tfrac12 G(M)+T_C(R,M)+\tfrac12 G(RM).
