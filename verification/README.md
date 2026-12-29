@@ -68,3 +68,7 @@ With NumPy 2.3.5 and SciPy 1.17.0, the peak was $`-1.000000000000`$. The maximum
 ## Shared randomness in the classical approximation
 
 The second script uses NumPy to check the [ordered products](../science/approximation.md) for two diagonal couplings on a three-level bath with a complex Hermitian drift. It enumerates three initial labels and all 64 real sign vectors. The degree of a word counts one per insertion plus the powers of the insertion times. All 242 ordered words through degree five agree to within 5 × 10⁻¹². The reference run gave a maximum difference of 2.22 × 10⁻¹⁶. Using independent signs for each coupling loses cross-correlations and fails at degree four. The additional 486 words at degree six include mismatches even with shared signs. A word mismatch alone gives no operational lower bound. That bound comes from the measured contrast.
+
+## When can a measurement record save one interval?
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

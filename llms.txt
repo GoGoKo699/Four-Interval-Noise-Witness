@@ -17,3 +17,10 @@ Learning and reproduction
 - learning/MILESTONES.md links 12 background and 18 result milestones.
 - references/RELATED_WORK.md separates causal breaks, higher correlations, Hamiltonian classification and this fixed-grid result. See references/references.bib.
 - verification/README.md documents python3 -B verification/check.py and python3 -B verification/moments.py. These are finite checks. The proofs are in science/.
+
+## When can a measurement record save one interval?
+
+For a maximally mixed bath qubit with noncommuting conditional dephasing Hamiltonians, [an intermediate record distinguishes unequal rotation speeds](science/extension.md) in three intervals on one chosen timing grid. Equal speeds still require four intervals even with arbitrary adaptive instruments. The earlier three-interval simulation for unitary pulses applies at both speeds.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

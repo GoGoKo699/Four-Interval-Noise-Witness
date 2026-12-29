@@ -41,3 +41,9 @@ The first twelve milestones build the experimental model and the meaning of a co
 | M28 | How close can a classical trajectory come? | Choose a common bath label and shared random signs. They reproduce the ordered moments needed for short-time evolution. | M05, M19 | [approximation](../science/approximation.md) |
 | M29 | Why is the sixth power optimal in the drift regime? | Count time integrals and insertion powers together. Compare the uniform approximation with the measured gap in trace distance. | M16, M28 | [approximation](../science/approximation.md) |
 | M30 | What can the experiment establish about nature? | Connect the sharp grid bound, the timing caveat and the sensitivity limit. Explain why rejecting preselected channels still leaves adaptive classical feedback open. | M13, M24, M25, M27, M29 | [model](../science/model.md) |
+
+## Apply the final milestone
+
+**Keep the first outcome.** For orthogonal axes and conditional speeds 1 and 2, choose three equal durations π/6. Then cos² x−cos² y = 1/2 and ‖X‖² = 3/16, giving an unnormalized rotation contrast −3/4. Explain why discarding the first outcome removes the dependence of the last signal on the middle control.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
