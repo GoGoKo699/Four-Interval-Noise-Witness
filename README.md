@@ -4,6 +4,12 @@
 
 The four-interval guarantee holds more generally for finite systems coupled to a finite, initially maximally mixed bath by a time-independent Hamiltonian. Four equal intervals of a suitably chosen length suffice whenever no fixed bath basis reduces the evolution to a random choice of system Hamiltonian. The qubit example makes four the smallest uniform bound.
 
+## When can a measurement record save one interval?
+
+For a maximally mixed bath qubit with noncommuting conditional dephasing Hamiltonians, [an intermediate record distinguishes unequal rotation speeds](science/extension.md) in three intervals on one chosen timing grid. Equal speeds still require four intervals even with arbitrary adaptive instruments. The earlier three-interval simulation for unitary pulses applies at both speeds.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## The experiment
 
 Prepare one of two opposite inputs. Let the system interact with the bath for four equal intervals. In the three gaps apply a rotation, a random pulse and the inverse rotation. Make a single final measurement. Repeat to compare the mean readouts for the two inputs.
