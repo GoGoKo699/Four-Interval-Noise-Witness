@@ -47,3 +47,9 @@ The first twelve milestones build the experimental model and the meaning of a co
 **Keep the first outcome.** For orthogonal axes and conditional speeds 1 and 2, choose three equal durations π/6. Then cos² x−cos² y = 1/2 and ‖X‖² = 3/16, giving an unnormalized rotation contrast −3/4. Explain why discarding the first outcome removes the dependence of the last signal on the middle control.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
+
+## Apply the final milestone
+
+Use X and Z for the two generators and take the bath Bloch vector along Y. Show why every two-step reset signal vanishes at equal speeds, and compute a third duration that distinguishes the bath after inserting one shared X rotation. Compare the answer for polarization along X+Z.
+
+[Compare with the derivation](../science/polarization.md) · [Reproduce a finite case](../verification/check_polarization.py)
