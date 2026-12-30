@@ -24,3 +24,8 @@ For a maximally mixed bath qubit with noncommuting conditional dephasing Hamilto
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/MILESTONES.md
 - Numerical checks — verification/check_extension.py
+
+## Polarization selects the shortest experiment
+
+- [Model and proof](science/polarization.md) — The shortest grid for a polarized noncommuting qubit bath has two intervals except at equal speeds with polarization perpendicular to the sum of the unit axes, where three are necessary and sufficient.
+- [Finite check](verification/check_polarization.py)

@@ -4,6 +4,10 @@
 
 The four-interval guarantee holds more generally for finite systems coupled to a finite, initially maximally mixed bath by a time-independent Hamiltonian. Four equal intervals of a suitably chosen length suffice whenever no fixed bath basis reduces the evolution to a random choice of system Hamiltonian. The qubit example makes four the smallest uniform bound.
 
+## What if the bath starts polarized?
+
+A nonzero initial polarization cuts the shortest distinguishing grid to two intervals for unequal speeds. At equal speeds two suffice if the polarization has a component along the sum of the two unit axes. A nonzero polarization perpendicular to that sum requires three. The [classification and complete two-interval simulation](science/polarization.md) cover nonparallel axes, freely chosen durations and arbitrary recorded instruments. See the [matrix experiments](verification/check_polarization.py).
+
 ## When can a measurement record save one interval?
 
 For a maximally mixed bath qubit with noncommuting conditional dephasing Hamiltonians, [an intermediate record distinguishes unequal rotation speeds](science/extension.md) in three intervals on one chosen timing grid. Equal speeds still require four intervals even with arbitrary adaptive instruments. The earlier three-interval simulation for unitary pulses applies at both speeds.

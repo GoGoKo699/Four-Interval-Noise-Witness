@@ -72,3 +72,7 @@ The second script uses NumPy to check the [ordered products](../science/approxim
 ## When can a measurement record save one interval?
 
 From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
+
+## [Polarization selects the shortest experiment](../science/polarization.md)
+
+Run `python3 verification/check_polarization.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
